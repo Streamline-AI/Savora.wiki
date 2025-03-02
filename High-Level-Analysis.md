@@ -1,5 +1,7 @@
 # High-Level Context Diagram
 
+Examples:
+[SWE Team Restaurant Advisor Context Diagram](https://github.com/gcivil-nyu-org/nyc-accessible-restaurant-advisor/wiki/High-Level-Analysis) 
 ![Context_Diagram drawio](https://github.com/user-attachments/assets/835ec07d-e41f-4c21-b920-59b3d2afdf19)
 
 # User Personas
@@ -34,6 +36,7 @@ The administrator is responsible for verifying the identity of travelers by revi
 ```
 
 ## Examples:
+[User Story Modeling Guide](https://www.romanpichler.com/blog/user-story-modelling/)
 ## Manage Routes - Solo Traveler, Safety Companion
 Solo Travelers, if they join through a university, can request a campus safe ride for secure on-campus travel, particularly during late-night hours. They can also delete their travel plans when no longer needed and share their live location with Safety Companions, allowing them to monitor their whereabouts and ensure safety during the trip.
 - As a university-affiliated Solo Traveler, I want to request a campus safe ride through the app so that I can travel safely on campus, especially during late-night hours.
