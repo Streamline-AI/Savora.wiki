@@ -28,9 +28,9 @@ The administrator is responsible for verifying the identity of travelers by revi
 ```md
 ## {Epic Name} - {Types of Personas (aka users) that are linked to this Epic}
 {Short description about what [a type of Persona] can do with this epic}
-- As a [a type of Persona], I want [goal] so that [benefit].
-- As a [a type of Persona], I want [goal] so that [benefit].
-- As a [a type of Persona], I want [goal] so that [benefit].
+- {As a [a type of Persona], I want [goal] so that [benefit]}
+- {As a [a type of Persona], I want [goal] so that [benefit]}
+- {As a [a type of Persona], I want [goal] so that [benefit]}
 ```
 
 ## Examples:
