@@ -1,6 +1,6 @@
 # High-Level Context Diagram
 
-Examples:
+## Examples:
 [SWE Team Restaurant Advisor Context Diagram](https://github.com/gcivil-nyu-org/nyc-accessible-restaurant-advisor/wiki/High-Level-Analysis) 
 ![Context_Diagram drawio](https://github.com/user-attachments/assets/835ec07d-e41f-4c21-b920-59b3d2afdf19)
 
