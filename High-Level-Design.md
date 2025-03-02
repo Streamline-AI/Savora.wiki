@@ -1,7 +1,7 @@
 Format:
 ```md
 # {Epic Name}
-<link to API/system Design Diagram>
+{link to the Epic's high level design diagram}
 ```
 # Example:
 # Companion Matching and Communication
